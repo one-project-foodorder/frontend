@@ -1,0 +1,18 @@
+# Dependencies and output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
