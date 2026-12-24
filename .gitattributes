@@ -1,0 +1,4 @@
+# Keep tracked text consistent on macOS and Windows.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
